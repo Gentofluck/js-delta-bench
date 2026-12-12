@@ -1,0 +1,2 @@
+{"mbps":10,"run":0,"mode":"delta","startedAt":"2026-12-12T14:13:03.552Z","cpuPercent":56.66544436295753,"download":173.20000000018626,"restore":22.100000000093132,"decode":10,"module":32.6999999997206,"total":238,"sha256":"4ffff6921fbfa56d4ea04fbbee6a82728a26221cb81436ddf0d189106736e86c"}
+{"mbps":10,"run":0,"mode":"native","startedAt":"2026-12-12T14:13:03.793Z","cpuPercent":67.36267840521796,"total":491.10000000009313}

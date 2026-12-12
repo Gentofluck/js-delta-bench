@@ -1,0 +1,11 @@
+{
+  "condition_mbps": 10,
+  "configured_cpus": 2,
+  "configured_memory_mib": 2048,
+  "browser_pairs": 10,
+  "samples_after_start": [
+    {"cpu_percent_one_core": 64.92, "memory_mib": 289.1},
+    {"cpu_percent_one_core": 63.38, "memory_mib": 326.6}
+  ],
+  "method": "docker stats, общая нагрузка контейнера, примерно один замер в секунду"
+}

@@ -1,0 +1,12 @@
+{
+	"name": "js-delta-bench",
+	"version": "1.0.0",
+	"dependencies": {
+		"fossil-delta": "2.0.0",
+		"puppeteer-core": "24.43.1"
+	},
+	"scripts": {
+		"experiment": "node runner/start.mjs",
+		"analyze": "python3 analysis/analyze.py"
+	}
+}

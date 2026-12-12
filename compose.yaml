@@ -1,0 +1,26 @@
+services:
+  experiment:
+    image: delta-benchmark:local
+    build:
+      context: .
+      args:
+        NODE_IMAGE: ${NODE_IMAGE:-node@sha256:048ed02c5fd52e86fda6fbd2f6a76cf0d4492fd6c6fee9e2c463ed5108da0e34}
+    init: true
+    shm_size: 1gb
+    cpus: 2
+    mem_limit: 2g
+    volumes:
+      - ${TEST_PROJECT:?Set TEST_PROJECT}:/source:ro
+      - ${BUNDLE_CACHE:?Set BUNDLE_CACHE}:/cache
+      - ${RESULT_DIR:?Set RESULT_DIR}:/output
+      - ${CONFIG_FILE:-./configs/experiment.json}:/bench/configs/experiment.json:ro
+    environment:
+      TEST_PROJECT: /source
+      BUNDLE_CACHE: /cache
+      SERIES_DIR: /output
+      CHROME_NO_SANDBOX: '1'
+      BENCH_IMAGE_ID: ${BENCH_IMAGE_ID:-not-recorded}
+      BENCH_COMMIT: ${BENCH_COMMIT:?Run via npm run experiment}
+      BENCH_DIRTY: ${BENCH_DIRTY:?Run via npm run experiment}
+      BENCH_BASE_IMAGE: ${NODE_IMAGE:-node@sha256:048ed02c5fd52e86fda6fbd2f6a76cf0d4492fd6c6fee9e2c463ed5108da0e34}
+    command: sh -ec 'git config --global --add safe.directory /source && python3 runner/history.py && python3 runner/series.py'

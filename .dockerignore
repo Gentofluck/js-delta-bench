@@ -1,0 +1,4 @@
+.git
+node_modules
+results
+__pycache__

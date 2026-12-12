@@ -1,0 +1,144 @@
+{"mbps": 0, "run": 0, "mode": "native", "total": 42.5}
+{"mbps": 0, "run": 0, "mode": "full", "download": 34.5, "restore": 0, "decode": 0.20000000018626451, "module": 4.7000000001862645, "total": 39.40000000037253}
+{"mbps": 0, "run": 0, "mode": "delta", "download": 32.90000000037253, "restore": 2, "decode": 0.09999999962747097, "module": 5, "total": 40}
+{"mbps": 0, "run": 1, "mode": "native", "total": 41.700000000186265}
+{"mbps": 0, "run": 1, "mode": "full", "download": 36.80000000074506, "restore": 0, "decode": 0.2999999998137355, "module": 5.8999999994412065, "total": 43}
+{"mbps": 0, "run": 1, "mode": "delta", "download": 32.90000000037253, "restore": 1.3999999994412065, "decode": 0.20000000018626451, "module": 4.7000000001862645, "total": 39.200000000186265}
+{"mbps": 0, "run": 2, "mode": "delta", "download": 35.89999999944121, "restore": 1.2000000001862645, "decode": 0.40000000037252903, "module": 5.2999999998137355, "total": 42.799999999813735}
+{"mbps": 0, "run": 2, "mode": "full", "download": 36.799999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 5.400000000372529, "total": 42.40000000037253}
+{"mbps": 0, "run": 2, "mode": "native", "total": 41.40000000037253}
+{"mbps": 0, "run": 3, "mode": "delta", "download": 33.40000000037253, "restore": 1.400000000372529, "decode": 0.2999999998137355, "module": 6.099999999627471, "total": 41.200000000186265}
+{"mbps": 0, "run": 3, "mode": "native", "total": 43.799999999813735}
+{"mbps": 0, "run": 3, "mode": "full", "download": 37, "restore": 0, "decode": 0.40000000037252903, "module": 6.2000000001862645, "total": 43.60000000055879}
+{"mbps": 0, "run": 4, "mode": "delta", "download": 34.60000000055879, "restore": 1.5, "decode": 0.2999999998137355, "module": 6.2000000001862645, "total": 42.60000000055879}
+{"mbps": 0, "run": 4, "mode": "full", "download": 36.40000000037253, "restore": 0, "decode": 0.20000000018626451, "module": 5.5, "total": 42.10000000055879}
+{"mbps": 0, "run": 4, "mode": "native", "total": 42.39999999944121}
+{"mbps": 0, "run": 5, "mode": "native", "total": 38.5}
+{"mbps": 0, "run": 5, "mode": "delta", "download": 35.10000000055879, "restore": 1, "decode": 0.2999999998137355, "module": 4.5, "total": 40.90000000037253}
+{"mbps": 0, "run": 5, "mode": "full", "download": 35.799999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 4.900000000372529, "total": 40.90000000037253}
+{"mbps": 0, "run": 6, "mode": "full", "download": 33.799999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 5.2000000001862645, "total": 39.200000000186265}
+{"mbps": 0, "run": 6, "mode": "delta", "download": 32.299999999813735, "restore": 1.300000000745058, "decode": 0.2999999998137355, "module": 5.3999999994412065, "total": 39.299999999813735}
+{"mbps": 0, "run": 6, "mode": "native", "total": 39.700000000186265}
+{"mbps": 0, "run": 7, "mode": "delta", "download": 35.299999999813735, "restore": 1.5, "decode": 0.2999999998137355, "module": 6, "total": 43.09999999962747}
+{"mbps": 0, "run": 7, "mode": "full", "download": 32.799999999813735, "restore": 0, "decode": 0.2999999998137355, "module": 6, "total": 39.09999999962747}
+{"mbps": 0, "run": 7, "mode": "native", "total": 42.299999999813735}
+{"mbps": 0, "run": 8, "mode": "native", "total": 40.5}
+{"mbps": 0, "run": 8, "mode": "delta", "download": 36.59999999962747, "restore": 2, "decode": 0.5, "module": 7.7999999998137355, "total": 46.89999999944121}
+{"mbps": 0, "run": 8, "mode": "full", "download": 38.19999999925494, "restore": 0, "decode": 0.30000000074505806, "module": 7.199999999254942, "total": 45.69999999925494}
+{"mbps": 0, "run": 9, "mode": "native", "total": 43}
+{"mbps": 0, "run": 9, "mode": "delta", "download": 32.700000000186265, "restore": 2.1000000005587935, "decode": 0.39999999944120646, "module": 7.900000000372529, "total": 43.10000000055879}
+{"mbps": 0, "run": 9, "mode": "full", "download": 34.30000000074506, "restore": 0, "decode": 0.09999999962747097, "module": 5.2000000001862645, "total": 39.60000000055879}
+{"mbps": 0, "run": 10, "mode": "delta", "download": 35.30000000074506, "restore": 1, "decode": 0.19999999925494194, "module": 4.300000000745058, "total": 40.80000000074506}
+{"mbps": 0, "run": 10, "mode": "full", "download": 35.60000000055879, "restore": 0, "decode": 0.2999999998137355, "module": 3.7000000001862645, "total": 39.60000000055879}
+{"mbps": 0, "run": 10, "mode": "native", "total": 38}
+{"mbps": 0, "run": 11, "mode": "full", "download": 34, "restore": 0, "decode": 0.20000000018626451, "module": 3.7999999998137355, "total": 38}
+{"mbps": 0, "run": 11, "mode": "delta", "download": 32.5, "restore": 0.8999999994412065, "decode": 0.10000000055879354, "module": 3.5, "total": 37}
+{"mbps": 0, "run": 11, "mode": "native", "total": 39.299999999813735}
+{"mbps": 10, "run": 0, "mode": "delta", "download": 37.200000000186265, "restore": 2.3999999994412065, "decode": 0.20000000018626451, "module": 6.099999999627471, "total": 45.89999999944121}
+{"mbps": 10, "run": 0, "mode": "full", "download": 89.59999999962747, "restore": 0, "decode": 0.30000000074505806, "module": 10.299999999813735, "total": 100.20000000018626}
+{"mbps": 10, "run": 0, "mode": "native", "total": 92.5}
+{"mbps": 10, "run": 1, "mode": "delta", "download": 38, "restore": 2.7000000001862645, "decode": 0.40000000037252903, "module": 9.299999999813735, "total": 50.40000000037253}
+{"mbps": 10, "run": 1, "mode": "native", "total": 90.5}
+{"mbps": 10, "run": 1, "mode": "full", "download": 90.30000000074506, "restore": 0, "decode": 0.2999999998137355, "module": 3.8999999994412065, "total": 94.5}
+{"mbps": 10, "run": 2, "mode": "delta", "download": 33.39999999944121, "restore": 0.7999999998137355, "decode": 0.10000000055879354, "module": 3.7999999998137355, "total": 38.09999999962747}
+{"mbps": 10, "run": 2, "mode": "full", "download": 89.80000000074506, "restore": 0, "decode": 0.19999999925494194, "module": 5, "total": 95}
+{"mbps": 10, "run": 2, "mode": "native", "total": 88.70000000018626}
+{"mbps": 10, "run": 3, "mode": "delta", "download": 38.5, "restore": 1.699999999254942, "decode": 0.40000000037252903, "module": 7.5, "total": 48.09999999962747}
+{"mbps": 10, "run": 3, "mode": "full", "download": 91.6000000005588, "restore": 0, "decode": 0.2999999998137355, "module": 8.299999999813735, "total": 100.20000000018626}
+{"mbps": 10, "run": 3, "mode": "native", "total": 92.20000000018626}
+{"mbps": 10, "run": 4, "mode": "delta", "download": 35.299999999813735, "restore": 2.2000000001862645, "decode": 0.5, "module": 7.7999999998137355, "total": 45.799999999813735}
+{"mbps": 10, "run": 4, "mode": "native", "total": 96.40000000037253}
+{"mbps": 10, "run": 4, "mode": "full", "download": 90.09999999962747, "restore": 0, "decode": 0.2999999998137355, "module": 8, "total": 98.3999999994412}
+{"mbps": 10, "run": 5, "mode": "native", "total": 93}
+{"mbps": 10, "run": 5, "mode": "full", "download": 90, "restore": 0, "decode": 0.40000000037252903, "module": 10.699999999254942, "total": 101.09999999962747}
+{"mbps": 10, "run": 5, "mode": "delta", "download": 37, "restore": 2.099999999627471, "decode": 0.30000000074505806, "module": 8.799999999813735, "total": 48.200000000186265}
+{"mbps": 10, "run": 6, "mode": "native", "total": 94.29999999981374}
+{"mbps": 10, "run": 6, "mode": "full", "download": 86.79999999981374, "restore": 0, "decode": 0.40000000037252903, "module": 8.899999999441206, "total": 96.09999999962747}
+{"mbps": 10, "run": 6, "mode": "delta", "download": 33.200000000186265, "restore": 0.7999999998137355, "decode": 0.20000000018626451, "module": 4.2999999998137355, "total": 38.5}
+{"mbps": 10, "run": 7, "mode": "delta", "download": 33.60000000055879, "restore": 0.6999999992549419, "decode": 0.20000000018626451, "module": 3.6000000005587935, "total": 38.10000000055879}
+{"mbps": 10, "run": 7, "mode": "native", "total": 86.29999999981374}
+{"mbps": 10, "run": 7, "mode": "full", "download": 90.20000000018626, "restore": 0, "decode": 0.20000000018626451, "module": 6.400000000372529, "total": 96.80000000074506}
+{"mbps": 10, "run": 8, "mode": "delta", "download": 33.89999999944121, "restore": 1.1000000005587935, "decode": 0.2999999998137355, "module": 6.5, "total": 41.799999999813735}
+{"mbps": 10, "run": 8, "mode": "native", "total": 94}
+{"mbps": 10, "run": 8, "mode": "full", "download": 91.5, "restore": 0, "decode": 0.5, "module": 10.399999999441206, "total": 102.3999999994412}
+{"mbps": 10, "run": 9, "mode": "native", "total": 97.70000000018626}
+{"mbps": 10, "run": 9, "mode": "full", "download": 89.79999999981374, "restore": 0, "decode": 0.7999999998137355, "module": 14.400000000372529, "total": 105}
+{"mbps": 10, "run": 9, "mode": "delta", "download": 38.59999999962747, "restore": 2.400000000372529, "decode": 0.39999999944120646, "module": 9, "total": 50.39999999944121}
+{"mbps": 10, "run": 10, "mode": "native", "total": 97.5}
+{"mbps": 10, "run": 10, "mode": "full", "download": 90.79999999981374, "restore": 0, "decode": 0.7000000001862645, "module": 13, "total": 104.5}
+{"mbps": 10, "run": 10, "mode": "delta", "download": 38.80000000074506, "restore": 2.699999999254942, "decode": 0.30000000074505806, "module": 8.5, "total": 50.30000000074506}
+{"mbps": 10, "run": 11, "mode": "full", "download": 87.90000000037253, "restore": 0, "decode": 0.2999999998137355, "module": 9.099999999627471, "total": 97.29999999981374}
+{"mbps": 10, "run": 11, "mode": "delta", "download": 36.5, "restore": 1.400000000372529, "decode": 0.2999999998137355, "module": 6.8999999994412065, "total": 45.09999999962747}
+{"mbps": 10, "run": 11, "mode": "native", "total": 94}
+{"mbps": 30, "run": 0, "mode": "native", "total": 52.799999999813735}
+{"mbps": 30, "run": 0, "mode": "full", "download": 50.40000000037253, "restore": 0, "decode": 0.2999999998137355, "module": 7.2999999998137355, "total": 58}
+{"mbps": 30, "run": 0, "mode": "delta", "download": 36.200000000186265, "restore": 1.3999999994412065, "decode": 0.30000000074505806, "module": 7.2999999998137355, "total": 45.200000000186265}
+{"mbps": 30, "run": 1, "mode": "full", "download": 55, "restore": 0, "decode": 0.20000000018626451, "module": 6.699999999254942, "total": 61.89999999944121}
+{"mbps": 30, "run": 1, "mode": "delta", "download": 32.80000000074506, "restore": 1.3999999994412065, "decode": 0.2999999998137355, "module": 6.800000000745058, "total": 41.30000000074506}
+{"mbps": 30, "run": 1, "mode": "native", "total": 52.39999999944121}
+{"mbps": 30, "run": 2, "mode": "full", "download": 54.59999999962747, "restore": 0, "decode": 0.2999999998137355, "module": 6.900000000372529, "total": 61.799999999813735}
+{"mbps": 30, "run": 2, "mode": "delta", "download": 37.09999999962747, "restore": 1.400000000372529, "decode": 0.2999999998137355, "module": 7.099999999627471, "total": 45.89999999944121}
+{"mbps": 30, "run": 2, "mode": "native", "total": 54.10000000055879}
+{"mbps": 30, "run": 3, "mode": "delta", "download": 33.09999999962747, "restore": 1.1000000005587935, "decode": 0.09999999962747097, "module": 6.5, "total": 40.799999999813735}
+{"mbps": 30, "run": 3, "mode": "native", "total": 56.299999999813735}
+{"mbps": 30, "run": 3, "mode": "full", "download": 54.40000000037253, "restore": 0, "decode": 0.2999999998137355, "module": 6.3999999994412065, "total": 61.09999999962747}
+{"mbps": 30, "run": 4, "mode": "native", "total": 55.89999999944121}
+{"mbps": 30, "run": 4, "mode": "delta", "download": 35.10000000055879, "restore": 2.099999999627471, "decode": 0.2999999998137355, "module": 7.900000000372529, "total": 45.40000000037253}
+{"mbps": 30, "run": 4, "mode": "full", "download": 54.799999999813735, "restore": 0, "decode": 0.2999999998137355, "module": 7.2000000001862645, "total": 62.299999999813735}
+{"mbps": 30, "run": 5, "mode": "full", "download": 54.5, "restore": 0, "decode": 0.2999999998137355, "module": 7.300000000745058, "total": 62.10000000055879}
+{"mbps": 30, "run": 5, "mode": "native", "total": 56.5}
+{"mbps": 30, "run": 5, "mode": "delta", "download": 33.90000000037253, "restore": 1.699999999254942, "decode": 0.40000000037252903, "module": 8.099999999627471, "total": 44.09999999962747}
+{"mbps": 30, "run": 6, "mode": "native", "total": 57.40000000037253}
+{"mbps": 30, "run": 6, "mode": "full", "download": 54.90000000037253, "restore": 0, "decode": 0.2999999998137355, "module": 7.5, "total": 62.700000000186265}
+{"mbps": 30, "run": 6, "mode": "delta", "download": 36.90000000037253, "restore": 1.5, "decode": 0.20000000018626451, "module": 7.5, "total": 46.10000000055879}
+{"mbps": 30, "run": 7, "mode": "delta", "download": 37.10000000055879, "restore": 1.7000000001862645, "decode": 0.2999999998137355, "module": 7.599999999627471, "total": 46.700000000186265}
+{"mbps": 30, "run": 7, "mode": "full", "download": 54.299999999813735, "restore": 0, "decode": 0.30000000074505806, "module": 6.8999999994412065, "total": 61.5}
+{"mbps": 30, "run": 7, "mode": "native", "total": 54}
+{"mbps": 30, "run": 8, "mode": "native", "total": 55.90000000037253}
+{"mbps": 30, "run": 8, "mode": "full", "download": 55.799999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 9, "total": 65}
+{"mbps": 30, "run": 8, "mode": "delta", "download": 36.200000000186265, "restore": 1.2000000001862645, "decode": 0.2999999998137355, "module": 4.3999999994412065, "total": 42.09999999962747}
+{"mbps": 30, "run": 9, "mode": "full", "download": 54.30000000074506, "restore": 0, "decode": 0.09999999962747097, "module": 4.900000000372529, "total": 59.30000000074506}
+{"mbps": 30, "run": 9, "mode": "delta", "download": 36.90000000037253, "restore": 0.900000000372529, "decode": 0.19999999925494194, "module": 5.400000000372529, "total": 43.40000000037253}
+{"mbps": 30, "run": 9, "mode": "native", "total": 56.299999999813735}
+{"mbps": 30, "run": 10, "mode": "delta", "download": 35.5, "restore": 2.7999999998137355, "decode": 0.40000000037252903, "module": 6.099999999627471, "total": 44.799999999813735}
+{"mbps": 30, "run": 10, "mode": "full", "download": 54.5, "restore": 0, "decode": 0.19999999925494194, "module": 6.5, "total": 61.19999999925494}
+{"mbps": 30, "run": 10, "mode": "native", "total": 51.799999999813735}
+{"mbps": 30, "run": 11, "mode": "delta", "download": 35.200000000186265, "restore": 1.3999999994412065, "decode": 0.20000000018626451, "module": 6.7000000001862645, "total": 43.5}
+{"mbps": 30, "run": 11, "mode": "full", "download": 53.09999999962747, "restore": 0, "decode": 0.20000000018626451, "module": 7.099999999627471, "total": 60.39999999944121}
+{"mbps": 30, "run": 11, "mode": "native", "total": 56.5}
+{"mbps": 100, "run": 0, "mode": "delta", "download": 31.5, "restore": 0.7999999998137355, "decode": 0.2999999998137355, "module": 5.099999999627471, "total": 37.69999999925494}
+{"mbps": 100, "run": 0, "mode": "full", "download": 42.200000000186265, "restore": 0, "decode": 0.09999999962747097, "module": 6.400000000372529, "total": 48.700000000186265}
+{"mbps": 100, "run": 0, "mode": "native", "total": 42.200000000186265}
+{"mbps": 100, "run": 1, "mode": "full", "download": 42, "restore": 0, "decode": 0.20000000018626451, "module": 6.2000000001862645, "total": 48.40000000037253}
+{"mbps": 100, "run": 1, "mode": "delta", "download": 36.299999999813735, "restore": 0.900000000372529, "decode": 0.20000000018626451, "module": 6.2999999998137355, "total": 43.700000000186265}
+{"mbps": 100, "run": 1, "mode": "native", "total": 46.09999999962747}
+{"mbps": 100, "run": 2, "mode": "native", "total": 40.59999999962747}
+{"mbps": 100, "run": 2, "mode": "full", "download": 42, "restore": 0, "decode": 0.19999999925494194, "module": 5.800000000745058, "total": 48}
+{"mbps": 100, "run": 2, "mode": "delta", "download": 36.40000000037253, "restore": 0.900000000372529, "decode": 0.19999999925494194, "module": 5.400000000372529, "total": 42.90000000037253}
+{"mbps": 100, "run": 3, "mode": "full", "download": 42.299999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 6.6000000005587935, "total": 49.10000000055879}
+{"mbps": 100, "run": 3, "mode": "delta", "download": 36.700000000186265, "restore": 1.699999999254942, "decode": 0.20000000018626451, "module": 6.2999999998137355, "total": 44.89999999944121}
+{"mbps": 100, "run": 3, "mode": "native", "total": 45.799999999813735}
+{"mbps": 100, "run": 4, "mode": "delta", "download": 36.799999999813735, "restore": 1.2000000001862645, "decode": 0.2999999998137355, "module": 6.2999999998137355, "total": 44.59999999962747}
+{"mbps": 100, "run": 4, "mode": "full", "download": 42, "restore": 0, "decode": 0.20000000018626451, "module": 7.2000000001862645, "total": 49.40000000037253}
+{"mbps": 100, "run": 4, "mode": "native", "total": 40.60000000055879}
+{"mbps": 100, "run": 5, "mode": "full", "download": 38.299999999813735, "restore": 0, "decode": 0.2999999998137355, "module": 7.2999999998137355, "total": 45.89999999944121}
+{"mbps": 100, "run": 5, "mode": "native", "total": 44.5}
+{"mbps": 100, "run": 5, "mode": "delta", "download": 36.40000000037253, "restore": 1.2000000001862645, "decode": 0.39999999944120646, "module": 6.7000000001862645, "total": 44.700000000186265}
+{"mbps": 100, "run": 6, "mode": "full", "download": 42.799999999813735, "restore": 0, "decode": 0.20000000018626451, "module": 7.2000000001862645, "total": 50.200000000186265}
+{"mbps": 100, "run": 6, "mode": "native", "total": 40.799999999813735}
+{"mbps": 100, "run": 6, "mode": "delta", "download": 35.700000000186265, "restore": 3, "decode": 0.20000000018626451, "module": 6.2999999998137355, "total": 45.200000000186265}
+{"mbps": 100, "run": 7, "mode": "delta", "download": 36.5, "restore": 1.2999999998137355, "decode": 0.20000000018626451, "module": 6.599999999627471, "total": 44.59999999962747}
+{"mbps": 100, "run": 7, "mode": "full", "download": 42.40000000037253, "restore": 0, "decode": 0.20000000018626451, "module": 5.7000000001862645, "total": 48.30000000074506}
+{"mbps": 100, "run": 7, "mode": "native", "total": 47.299999999813735}
+{"mbps": 100, "run": 8, "mode": "native", "total": 44.10000000055879}
+{"mbps": 100, "run": 8, "mode": "full", "download": 45.89999999944121, "restore": 0, "decode": 0.30000000074505806, "module": 7.5, "total": 53.700000000186265}
+{"mbps": 100, "run": 8, "mode": "delta", "download": 32.89999999944121, "restore": 1.5, "decode": 0.20000000018626451, "module": 6.6000000005587935, "total": 41.200000000186265}
+{"mbps": 100, "run": 9, "mode": "native", "total": 44.10000000055879}
+{"mbps": 100, "run": 9, "mode": "delta", "download": 34.59999999962747, "restore": 1.2999999998137355, "decode": 0.2999999998137355, "module": 6.7000000001862645, "total": 42.89999999944121}
+{"mbps": 100, "run": 9, "mode": "full", "download": 38.59999999962747, "restore": 0, "decode": 0.2999999998137355, "module": 7.300000000745058, "total": 46.200000000186265}
+{"mbps": 100, "run": 10, "mode": "native", "total": 43.700000000186265}
+{"mbps": 100, "run": 10, "mode": "full", "download": 42.09999999962747, "restore": 0, "decode": 0.30000000074505806, "module": 5.7999999998137355, "total": 48.200000000186265}
+{"mbps": 100, "run": 10, "mode": "delta", "download": 36.59999999962747, "restore": 1, "decode": 0.20000000018626451, "module": 5.7999999998137355, "total": 43.59999999962747}
+{"mbps": 100, "run": 11, "mode": "delta", "download": 33.700000000186265, "restore": 1.2000000001862645, "decode": 0.20000000018626451, "module": 6.3999999994412065, "total": 41.5}
+{"mbps": 100, "run": 11, "mode": "native", "total": 44.299999999813735}
+{"mbps": 100, "run": 11, "mode": "full", "download": 44.5, "restore": 0, "decode": 0.19999999925494194, "module": 6.7000000001862645, "total": 51.39999999944121}

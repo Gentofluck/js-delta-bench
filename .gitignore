@@ -1,0 +1,9 @@
+node_modules/
+results/local*/
+__pycache__/
+results/pilot/
+results/compose-pilot/
+results/browser-series/
+results/history.jsonl
+results/local-browser/
+configs/local*.json

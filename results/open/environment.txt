@@ -1,0 +1,9 @@
+Образ Docker, использованный в обеих сериях: sha256:7ae754f0233c256942116eb94fdd5e4f80de5e4c47792ffb825f83535ae068f7
+
+SHA-256 файлов в образе:
+44a2b736ecb5bcb87681af641b2c53ad23bb8d91d9030622a2d164fdca168290  runner/history.py
+1eb5124258dc72d142510966ecd55e8476e39005d38f294dccdc03eee998b32e  runner/browser.mjs
+b2dabca32a8b10e072a8fe11971da38574ce168605ea5d8504f0dfc660462121  runner/browser-client.js
+582374901ec737fd5b03e62b0259f362d613eed800727929161f39287884c570  runner/compare-history.mjs
+0c50b69ec7db896bae4faf7901780ff0df907e23af9bb9c328ff152a0293aea8  runner/series.py
+7795042d5eeb73e962d7d7a7bbc13581e965403f7be991eb73dc8bcfbc649f0a  configs/experiment.json

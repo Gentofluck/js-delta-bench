@@ -1,0 +1,76 @@
+{
+  "oldCommit": "fee381a9f7c7ecb7985876fbdd46b1306b4afdf1",
+  "newCommit": "c98fe64cd84e7fd84cd2ccf96dfd611d325e71f0",
+  "benchCommit": "8982fdb7e1c06ae47b71c8c5476aef39f95bb796",
+  "benchDirty": "true",
+  "baseImage": "node@sha256:048ed02c5fd52e86fda6fbd2f6a76cf0d4492fd6c6fee9e2c463ed5108da0e34",
+  "imageId": "sha256:a88a7ba81b79e406260c9f3f7ce38fa79ef62c68af60027c9ed213959ba36835",
+  "startedAt": "2026-12-12T14:13:14.041Z",
+  "node": "v22.16.0",
+  "browser": "Chrome/156.0.8078.149",
+  "machine": {
+    "platform": "linux",
+    "release": "6.10.14-linuxkit",
+    "arch": "arm64",
+    "cpu": "unknown",
+    "cpuCount": 8,
+    "memoryBytes": 4109803520,
+    "cpuQuota": "200000 100000"
+  },
+  "config": {
+    "revision": "3c4d9586e7c88a00491e5a38cb6b2d655cb24abf",
+    "transitions": 10,
+    "gzipLevel": 6,
+    "repetitions": 20,
+    "warmup": 5,
+    "seed": 42,
+    "browserMbps": [
+      0,
+      10,
+      30,
+      100
+    ],
+    "browserPairs": 12,
+    "latencyMs": 30,
+    "project": {
+      "lockFile": "frontend/package-lock.json",
+      "dependencyDir": "frontend/node_modules",
+      "install": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "build": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "outputDir": "frontend/dist",
+      "bundleGlob": "assets/index-*.js",
+      "watchPaths": []
+    },
+    "aaRuns": 20,
+    "browserWarmup": 2,
+    "screening": {
+      "enabled": true,
+      "mbps": 10,
+      "pairs": 1,
+      "warmup": 1,
+      "maxTransitions": 12
+    }
+  },
+  "fullBytes": 273267,
+  "deltaBytes": 153,
+  "nativeBytes": 273281,
+  "modes": [
+    "delta",
+    "native"
+  ],
+  "runMode": "screening",
+  "seedOffset": 51
+}

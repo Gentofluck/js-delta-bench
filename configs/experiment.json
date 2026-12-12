@@ -1,0 +1,44 @@
+{
+	"revision": "3c4d9586e7c88a00491e5a38cb6b2d655cb24abf",
+	"gzipLevel": 6,
+	"seed": 42,
+	"browserMbps": [
+		0,
+		10,
+		30,
+		100
+	],
+	"browserPairs": 12,
+	"latencyMs": 30,
+	"project": {
+		"lockFile": "frontend/package-lock.json",
+		"dependencyDir": "frontend/node_modules",
+		"install": [
+			"npm",
+			"--prefix",
+			"frontend",
+			"ci",
+			"--no-audit",
+			"--no-fund"
+		],
+		"build": [
+			"npm",
+			"--prefix",
+			"frontend",
+			"run",
+			"build"
+		],
+		"outputDir": "frontend/dist",
+		"bundleGlob": "assets/index-*.js",
+		"watchPaths": []
+	},
+	"aaRuns": 20,
+	"browserWarmup": 2,
+	"screening": {
+		"enabled": true,
+		"mbps": 10,
+		"pairs": 1,
+		"warmup": 1,
+		"maxTransitions": 12
+	}
+}

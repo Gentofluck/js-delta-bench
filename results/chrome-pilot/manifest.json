@@ -1,0 +1,21 @@
+{
+  "oldCommit": "скрыто",
+  "newCommit": "скрыто",
+  "version": "Chrome/158.0.8127.109",
+  "config": {
+    "revision": "скрыто",
+    "transitions": 10,
+    "gzipLevel": 6,
+    "repetitions": 20,
+    "warmup": 5,
+    "seed": 42,
+    "browserMbps": [
+      0,
+      10,
+      100
+    ],
+    "browserPairs": 12
+  },
+  "fullBytes": 79737,
+  "deltaBytes": 18833
+}

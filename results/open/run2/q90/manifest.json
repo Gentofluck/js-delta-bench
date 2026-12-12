@@ -1,0 +1,61 @@
+{
+  "oldCommit": "e2bfe8c2f515fa3b5d48ab997fcb6de815e71cd3",
+  "newCommit": "84f055a780feca2705d9e4a4fcf87a5c3fef5ad7",
+  "benchCommit": "8982fdb7e1c06ae47b71c8c5476aef39f95bb796",
+  "benchDirty": "true",
+  "baseImage": "node@sha256:f9ab18e354e6855ae56ef2b290dd225c1e51a564f87584b9bd21dd651838830e",
+  "startedAt": "2026-12-12T13:49:34.348Z",
+  "node": "v18.20.8",
+  "browser": "Chrome/156.0.8078.149",
+  "machine": {
+    "platform": "linux",
+    "release": "6.10.14-linuxkit",
+    "arch": "arm64",
+    "cpu": "unknown",
+    "cpuCount": 8,
+    "memoryBytes": 4109803520,
+    "cpuQuota": "200000 100000"
+  },
+  "config": {
+    "revision": "867ad08034b28cbe0c76d5f1d055113e21db0233",
+    "transitions": 10,
+    "gzipLevel": 6,
+    "repetitions": 20,
+    "warmup": 5,
+    "seed": 42,
+    "browserMbps": [
+      0,
+      10,
+      30,
+      100
+    ],
+    "browserPairs": 12,
+    "latencyMs": 30,
+    "project": {
+      "lockFile": "package-lock.json",
+      "install": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "build": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "outputDir": "dist",
+      "bundleGlob": "assets/index-*.js"
+    },
+    "aaRuns": 20
+  },
+  "fullBytes": 851,
+  "deltaBytes": 480,
+  "nativeBytes": 878,
+  "modes": [
+    "full",
+    "delta",
+    "native"
+  ],
+  "runMode": "experiment"
+}
